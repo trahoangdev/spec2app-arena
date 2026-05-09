@@ -1,0 +1,26 @@
+[
+  {
+    "id": "REQ-001",
+    "featureId": "FEAT-001",
+    "scenario": "User adds an income transaction with amount and category.",
+    "expectedBehavior": "The transaction appears in the list and increases monthly balance by the entered amount.",
+    "priority": "P0",
+    "status": "not_tested"
+  },
+  {
+    "id": "REQ-002",
+    "featureId": "FEAT-001",
+    "scenario": "User adds an expense transaction with amount and category.",
+    "expectedBehavior": "The transaction appears in the list and decreases monthly balance by the entered amount.",
+    "priority": "P0",
+    "status": "not_tested"
+  },
+  {
+    "id": "REQ-003",
+    "featureId": "FEAT-002",
+    "scenario": "User reviews current-month totals after multiple transactions.",
+    "expectedBehavior": "The dashboard shows total income, total expenses, and remaining balance for the month.",
+    "priority": "P0",
+    "status": "not_tested"
+  }
+]
